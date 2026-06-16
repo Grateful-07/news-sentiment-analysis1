@@ -1,0 +1,14 @@
+# Python environment and caches
+__pycache__/
+*.pyc
+.venv/
+env/
+vcs.xml
+
+# Data files (Prevents 77MB data from breaking GitHub file limits)
+data/raw/*
+!.gitkeep
+
+# IDE settings
+.vscode/xs
+.DS_Store
